@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DCoder SYS — Desenvolvimento Web & Automação</title>
+  <meta name="description" content="Desenvolvedor Fullstack focado em Landing Pages de alta conversão e automações de marketing.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root{
+      --bg:#080808;
+      --card:#0f0f10;
+      --red:#E53935;
+      --muted:#cfcfcf;
+    }
+    html,body{
+      height:100%;
+      overflow-x: hidden;
+      max-width: 100%;
+      scroll-behavior: smooth;
+    }
+    body { 
+      background:var(--bg); 
+      color:var(--muted); 
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      width: 100%;
+    }
+    .glass { background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02)); backdrop-filter: blur(10px); }
+    @keyframes floatUp { from { transform: translateY(18px); opacity:0 } to { transform: translateY(0); opacity:1 } }
+    .fade-up { animation: floatUp .7s ease both; }
+    .stagger-1 { animation-delay: .1s }
+    .stagger-2 { animation-delay: .25s }
+    .stagger-3 { animation-delay: .4s }
+    .mockup-lg { width:100%; max-width:420px; height:auto }
+    .card-hover:hover { transform: translateY(-6px); transition: transform .25s ease; border-color: #E53935; }
+    
+    .container-main {
+      width: 100%;
+      max-width: 100%;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+    
+    .blur-glow {
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: rgba(229, 57, 53, 0.15);
+      filter: blur(100px);
+      z-index: -1;
+      border-radius: 50%;
+    }
+
+    input, textarea, select {
+      background: #1f1f1f !important;
+      border: 1px solid #374151 !important;
+      color: white !important;
+    }
+    
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: #E53935 !important;
+      box-shadow: 0 0 0 2px rgba(229, 57, 53, 0.2);
+    }
+  </style>
+</head>
+<body class="antialiased relative">
+
+<header class="min-h-screen flex items-center bg-[#080808] pb-10 pt-6 relative overflow-hidden">
+  <div class="blur-glow top-0 right-0"></div>
+  
+  <div class="container-main mx-auto px-4 max-w-6xl relative z-10">
+    <div class="grid md:grid-cols-2 items-center gap-8 md:gap-16">
+
+      <div class="fade-up stagger-1 order-2 md:order-1">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center bg-gradient-to-br from-red-600 to-red-500 rounded-xl shadow-xl font-extrabold text-black text-sm md:text-base">DS</div>
+          <span class="text-xs md:text-sm tracking-wider text-zinc-500 uppercase">DCoder SYS</span>
+        </div>
+
+        <h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-white mb-4 md:mb-6">
+          Desenvolvimento <span class="text-red-500">Moderno</span> e Focado em Resultado
+        </h1>
+
+        <p class="text-zinc-300 max-w-xl mb-6 md:mb-8 text-sm md:text-base">
+          Transformo necessidades de negócio em código. Crio Landing Pages de alta conversão, automações de processos e soluções web sob medida. Sem enrolação técnica, foco no seu lucro.
+        </p>
+
+        <div class="flex flex-wrap gap-3 md:gap-4 mb-6 md:mb-8">
+          <a href="#contato" class="px-5 py-2.5 md:px-6 md:py-3 rounded-full font-semibold text-black bg-gradient-to-r from-red-500 to-red-600 shadow-xl text-sm md:text-base w-full md:w-auto text-center hover:from-red-600 hover:to-red-700 transition-all transform hover:scale-105">
+            Solicitar Orçamento
+          </a>
+          <a href="#projetos" class="px-5 py-2.5 md:px-6 md:py-3 rounded-full border border-zinc-800 text-zinc-300 text-sm md:text-base w-full md:w-auto text-center hover:bg-zinc-800 transition-all">
+            Ver Portfólio
+          </a>
+        </div>
+
+        <div class="flex flex-wrap gap-2 text-xs text-zinc-400">
+          <span class="px-2 py-1 rounded bg-zinc-900 border border-zinc-800">HTML/CSS/JS</span>
+          <span class="px-2 py-1 rounded bg-zinc-900 border border-zinc-800">Automações API</span>
+          <span class="px-2 py-1 rounded bg-zinc-900 border border-zinc-800">Performance</span>
+        </div>
+      </div>
+
+      <div class="relative flex justify-center fade-up stagger-2 order-1 md:order-2 mb-8 md:mb-0">
+        <div class="mockup-lg rounded-2xl bg-gradient-to-br from-zinc-800 to-zinc-900 border border-zinc-700 aspect-video flex items-center justify-center shadow-2xl relative overflow-hidden group">
+            <div class="absolute inset-0 bg-black/50 z-10"></div>
+            <img src="https://iad.microlink.io/FEFRvyv5zvx51D558iat86CvyWy1Ew--saG3qqKDsYADCwie2KdTTMAiseaopB3gqhuCpeR_eRec2NlP39lHyg.png" class="absolute inset-0 w-full h-full object-cover opacity-50" alt="Background">
+            <div class="text-center p-6 relative z-20">
+                <p class="text-zinc-300 text-sm mb-2 font-mono">Status: Disponível para projetos</p>
+                <div class="text-5xl md:text-6xl font-black text-white tracking-tighter">READY<span class="text-red-500">.</span></div>
+            </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<section id="sobre" class="py-16 md:py-24 border-t border-zinc-900 bg-[#080808] relative">
+  <div class="container-main mx-auto px-4 max-w-6xl">
+    <div class="grid md:grid-cols-3 gap-8">
+        <div class="md:col-span-2">
+            <h2 class="text-2xl md:text-3xl font-bold text-red-500 mb-4 md:mb-6">O Desenvolvedor</h2>
+            <p class="text-zinc-300 leading-relaxed text-base md:text-lg mb-4">
+              Sou desenvolvedor com base sólida em lógica de programação e arquitetura de sistemas e especialista em Front-end para web.
+            </p>
+            <p class="text-zinc-400 leading-relaxed text-sm md:text-base">
+              Meu foco não é apenas "entregar um site", mas criar uma ferramenta que funcione para o seu negócio. Seja automatizando uma planilha manual ou criando uma página que carrega em menos de 1 segundo para não perder cliques em anúncios. Trabalho com clareza, prazos cumpridos e código limpo.
+            </p>
+        </div>
+        <div class="glass p-6 rounded-xl border border-zinc-800">
+            <h3 class="text-white font-bold mb-4">Stack Tecnológico</h3>
+            <div class="flex flex-wrap gap-2">
+                <span class="text-xs bg-red-900/30 text-red-400 px-2 py-1 rounded">HTML5</span>
+                <span class="text-xs bg-red-900/30 text-red-400 px-2 py-1 rounded">CSS3 / Tailwind</span>
+                <span class="text-xs bg-red-900/30 text-red-400 px-2 py-1 rounded">JavaScript</span>
+                <span class="text-xs bg-zinc-800 text-zinc-400 px-2 py-1 rounded">APIs & Integrações</span>
+                <span class="text-xs bg-zinc-800 text-zinc-400 px-2 py-1 rounded">Git</span>
+                <span class="text-xs bg-zinc-800 text-zinc-400 px-2 py-1 rounded">Modelagem de Dados</span>
+            </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" class="py-16 md:py-24 bg-[#080808]">
+  <div class="container-main mx-auto px-4 max-w-6xl">
+    <h2 class="text-2xl md:text-3xl font-bold text-red-500 text-center mb-10 md:mb-14 fade-up">Como posso te ajudar</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
+      
+      <div class="glass p-6 rounded-xl border border-zinc-800 card-hover fade-up stagger-1 shadow-xl">
+        <div class="w-12 h-12 bg-zinc-900 rounded-lg flex items-center justify-center mb-4 text-2xl">🚀</div>
+        <h3 class="text-lg font-semibold text-white mb-2">Landing Pages & Sites</h3>
+        <p class="text-sm text-zinc-400">Páginas de vendas, captura ou institucionais. Otimizadas para carregar rápido e converter visitantes em clientes.</p>
+      </div>
+
+      <div class="glass p-6 rounded-xl border border-zinc-800 card-hover fade-up stagger-2 shadow-xl">
+        <div class="w-12 h-12 bg-zinc-900 rounded-lg flex items-center justify-center mb-4 text-2xl">⚙️</div>
+        <h3 class="text-lg font-semibold text-white mb-2">Automações & Integrações</h3>
+        <p class="text-sm text-zinc-400">Conecto seu site ao seu CRM, WhatsApp ou planilhas. Chega de copiar e colar dados manualmente.</p>
+      </div>
+
+      <div class="glass p-6 rounded-xl border border-zinc-800 card-hover fade-up stagger-3 shadow-xl">
+        <div class="w-12 h-12 bg-zinc-900 rounded-lg flex items-center justify-center mb-4 text-2xl">🛠️</div>
+        <h3 class="text-lg font-semibold text-white mb-2">Manutenção & Ajustes</h3>
+        <p class="text-sm text-zinc-400">Já tem um site mas ele está quebrado ou precisa mudar algo? Faço correções pontuais e melhorias de código.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="py-16 md:py-24 bg-zinc-900/50 border-t border-zinc-800">
+  <div class="container-main mx-auto px-4 max-w-6xl">
+    <h3 class="text-2xl md:text-3xl font-bold text-red-500 text-center mb-12 fade-up">Por que fechar comigo?</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+      
+      <div class="glass p-6 rounded-xl border border-zinc-700 fade-up stagger-1">
+        <h4 class="text-white font-semibold text-lg mb-2">⚡ Velocidade Real</h4>
+        <p class="text-zinc-400 text-sm">Não enrolo. Se prometo para terça-feira, entrego na terça-feira. Uso tecnologias ágeis para prototipar e finalizar rápido.</p>
+      </div>
+
+      <div class="glass p-6 rounded-xl border border-zinc-700 fade-up stagger-2">
+        <h4 class="text-white font-semibold text-lg mb-2">💎 Qualidade de Código</h4>
+        <p class="text-zinc-400 text-sm">Nada de gambiarras que quebram amanhã. Desenvolvo pensando na estabilidade e na facilidade de manutenção futura.</p>
+      </div>
+
+      <div class="glass p-6 rounded-xl border border-zinc-700 fade-up stagger-3">
+        <h4 class="text-white font-semibold text-lg mb-2">🤝 Comunicação Direta</h4>
+        <p class="text-zinc-400 text-sm">Sem intermediários. Você fala diretamente com quem está escrevendo o código. Entendo o problema e proponho a solução.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="projetos" class="py-16 md:py-24 bg-[#080808] border-t border-zinc-900">
+  <div class="container-main mx-auto px-4 max-w-6xl">
+    <h3 class="text-2xl md:text-3xl font-bold text-red-500 mb-8 md:mb-10 fade-up">Projetos Realizados</h3>
+    <p class="text-zinc-400 mb-8 -mt-6">Alguns trabalhos recentes desenvolvidos e entregues.</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10">
+
+      <div class="group rounded-xl overflow-hidden glass border border-zinc-800 shadow-xl transition-transform duration-300 hover:-translate-y-2">
+        <div class="overflow-hidden bg-zinc-800">
+             <img src="https://iad.microlink.io/FEFRvyv5zvx51D558iat86CvyWy1Ew--saG3qqKDsYADCwie2KdTTMAiseaopB3gqhuCpeR_eRec2NlP39lHyg.png" class="w-full object-cover group-hover:scale-105 transition duration-500" alt="Warriors Shoes" />
+        </div>
+        <div class="p-4 md:p-6 bg-zinc-900/40">
+          <h4 class="font-semibold text-white text-base md:text-lg">Warriors Shoes</h4>
+          <p class="text-xs md:text-sm text-zinc-400 mb-3 md:mb-4">Landing page visual com foco em design de produto.</p>
+          <a href="https://d-coder-sys.github.io/WarriorsShoes/" target="_blank" class="text-xs md:text-sm px-3 py-2 rounded bg-zinc-800 text-white font-semibold inline-block hover:bg-red-600 transition">Ver Online ↗</a>
+        </div>
+      </div>
+
+      <div class="group rounded-xl overflow-hidden glass border border-zinc-800 shadow-xl transition-transform duration-300 hover:-translate-y-2">
+        <div class="overflow-hidden bg-zinc-800">
+             <img src="https://iad.microlink.io/D-kRyAjHOyLSJpcaiQoHTXy-2DbxGVnFU6AsVtFqLKkiEWShh4_nL42TjiVmNY7GaybUo2mC_uji2Pp24szdGA.png" class="w-full object-cover group-hover:scale-105 transition duration-500" alt="Project Landing" />
+        </div>
+        <div class="p-4 md:p-6 bg-zinc-900/40">
+          <h4 class="font-semibold text-white text-base md:text-lg">Project Landing</h4>
+          <p class="text-xs md:text-sm text-zinc-400 mb-3 md:mb-4">Estrutura otimizada para captação de leads.</p>
+          <a href="https://d-coder-sys.github.io/Project-landing/" target="_blank" class="text-xs md:text-sm px-3 py-2 rounded bg-zinc-800 text-white font-semibold inline-block hover:bg-red-600 transition">Ver Online ↗</a>
+        </div>
+      </div>
+
+      <div class="group rounded-xl overflow-hidden glass border border-zinc-800 shadow-xl transition-transform duration-300 hover:-translate-y-2">
+        <div class="overflow-hidden bg-zinc-800">
+             <img src="https://iad.microlink.io/0pT6KQnmVKZhFXtCDZtP0JTM6uq_Xos7QUyZ5L5nOZmnrh7UedadB8QW8gHSbZaBI3jdTs8__sMfTkC2jW0cJA.png" class="w-full object-cover group-hover:scale-105 transition duration-500" alt="Cursos Militares" />
+        </div>
+        <div class="p-4 md:p-6 bg-zinc-900/40">
+          <h4 class="font-semibold text-white text-base md:text-lg">Landing Cursos Militares</h4>
+          <p class="text-xs md:text-sm text-zinc-400 mb-3 md:mb-4">Página de vendas de infoproduto (Deploy na Vercel).</p>
+          <a href="https://leadpagemodelo.vercel.app/" target="_blank" class="text-xs md:text-sm px-3 py-2 rounded bg-zinc-800 text-white font-semibold inline-block hover:bg-red-600 transition">Ver Online ↗</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="produtos" class="py-16 md:py-24 bg-zinc-900/30 border-t border-zinc-800">
+  <div class="container-main mx-auto px-4 max-w-6xl">
+    <div class="text-center mb-12">
+        <h3 class="text-2xl md:text-3xl font-bold text-red-500 mb-2 fade-up">Serviços Pacotizados</h3>
+        <p class="text-zinc-400">Soluções com escopo definido para agilizar seu negócio.</p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 max-w-5xl mx-auto">
+      
+      <div class="glass p-6 rounded-xl border border-zinc-700 fade-up stagger-1 flex flex-col">
+        <h4 class="text-xl font-bold text-white mb-2">Landing Page Express</h4>
+        <p class="text-zinc-300 mb-4 text-sm">Ideal para quem precisa lançar amanhã.</p>
+        <ul class="text-zinc-400 text-sm mb-6 space-y-2 flex-grow">
+          <li>✔️ Adaptação de Template Premium</li>
+          <li>✔️ Texto e Cores customizados</li>
+          <li>✔️ Botão WhatsApp Configurado</li>
+          <li>✔️ Entrega em 48h</li>
+        </ul>
+        <div class="text-2xl font-bold text-white mb-6">A partir de R$ 297</div>
+        <a href="#contato" class="w-full border border-zinc-600 text-white py-3 rounded-lg text-center font-semibold hover:bg-zinc-800 transition">Tenho Interesse</a>
+      </div>
+      
+      <div class="glass p-6 rounded-xl border-2 border-red-500 relative fade-up stagger-2 flex flex-col transform scale-105 bg-zinc-900">
+        <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+          <span class="bg-red-500 text-black px-3 py-1 rounded-full text-xs font-bold uppercase">Recomendado</span>
+        </div>
+        <h4 class="text-xl font-bold text-white mb-2">Site + Automação</h4>
+        <p class="text-zinc-300 mb-4 text-sm">Profissionalize sua captação de clientes.</p>
+        <ul class="text-zinc-400 text-sm mb-6 space-y-2 flex-grow">
+          <li>✔️ Design Exclusivo</li>
+          <li>✔️ Formulário integrado ao E-mail</li>
+          <li>✔️ Pixel do Facebook/Google</li>
+          <li>✔️ Otimização de Velocidade</li>
+          <li>✔️ 30 dias de suporte</li>
+        </ul>
+        <div class="text-2xl font-bold text-white mb-6">Sob Consulta</div>
+        <a href="#contato" class="w-full bg-red-600 text-white py-3 rounded-lg text-center font-semibold hover:bg-red-700 transition">Solicitar Orçamento</a>
+      </div>
+      
+      <div class="glass p-6 rounded-xl border border-zinc-700 fade-up stagger-3 flex flex-col">
+        <h4 class="text-xl font-bold text-white mb-2">Hora Técnica / Freelance</h4>
+        <p class="text-zinc-300 mb-4 text-sm">Para ajustes, bugs e melhorias.</p>
+        <ul class="text-zinc-400 text-sm mb-6 space-y-2 flex-grow">
+          <li>✔️ Correção de bugs HTML/CSS/JS</li>
+          <li>✔️ Ajustes de responsividade</li>
+          <li>✔️ Integrações simples</li>
+          <li>✔️ Cobrança por hora ou projeto</li>
+        </ul>
+        <div class="text-2xl font-bold text-white mb-6">A combinar</div>
+        <a href="#contato" class="w-full border border-zinc-600 text-white py-3 rounded-lg text-center font-semibold hover:bg-zinc-800 transition">Falar sobre Projeto</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="py-16 md:py-20 bg-[#080808] border-t border-zinc-900">
+  <div class="container-main mx-auto px-4 max-w-6xl">
+    <h3 class="text-lg font-bold text-zinc-500 text-center mb-8 fade-up uppercase tracking-widest">Tecnologias que domino</h3>
+    <div class="flex flex-wrap justify-center gap-6 md:gap-12 opacity-60">
+        <span class="text-xl font-bold text-zinc-400">JavaScript</span>
+        <span class="text-xl font-bold text-zinc-400">Tailwind</span>
+        <span class="text-xl font-bold text-zinc-400">Git</span>
+        <span class="text-xl font-bold text-zinc-400">APIs REST</span>
+        <span class="text-xl font-bold text-zinc-400">Vercel</span>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="py-16 md:py-24 bg-zinc-900 border-t border-zinc-800">
+  <div class="container-main mx-auto px-4 max-w-2xl">
+    <h3 class="text-2xl md:text-3xl font-bold text-red-500 text-center mb-4 fade-up">Vamos Conversar?</h3>
+    <p class="text-center text-zinc-400 mb-8">Preencha o formulário abaixo ou me chame direto no WhatsApp.</p>
+    
+    <div class="text-center mb-8 fade-up">
+        <a href="https://wa.me/5585996604247?text=Ol%C3%A1%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" class="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#128C7E] text-white font-bold py-3 px-8 rounded-full transition shadow-lg transform hover:scale-105">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chamar no WhatsApp
+        </a>
+    </div>
+
+    <form action="https://formspree.io/f/xnnezavw" method="POST" class="glass p-6 md:p-8 rounded-xl border border-zinc-700 fade-up stagger-1">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+        <input type="text" name="nome" placeholder="Seu nome" required class="w-full bg-zinc-800 border border-zinc-700 rounded-lg p-3 text-white text-sm md:text-base focus:border-red-500 focus:ring-2 focus:ring-red-500 transition">
+        <input type="email" name="email" placeholder="Seu e-mail" required class="w-full bg-zinc-800 border border-zinc-700 rounded-lg p-3 text-white text-sm md:text-base focus:border-red-500 focus:ring-2 focus:ring-red-500 transition">
+      </div>
+      
+      <select name="assunto" class="w-full bg-zinc-800 border border-zinc-700 rounded-lg p-3 mb-4 text-white text-sm md:text-base focus:border-red-500 focus:ring-2 focus:ring-red-500 transition">
+        <option value="Orcamento">Tenho interesse em um orçamento</option>
+        <option value="Parceria">Quero propor uma parceria</option>
+        <option value="Outro">Outro assunto</option>
+      </select>
+      
+      <textarea name="mensagem" placeholder="Descreva seu projeto..." required class="w-full bg-zinc-800 border border-zinc-700 rounded-lg p-3 mb-6 h-32 text-white text-sm md:text-base focus:border-red-500 focus:ring-2 focus:ring-red-500 transition"></textarea>
+      
+      <button type="submit" class="w-full bg-red-600 text-white py-3 rounded-lg font-semibold text-sm md:text-base hover:bg-red-700 transition">Enviar E-mail</button>
+    </form>
+  </div>
+</section>
+
+<footer class="py-12 bg-[#080808] border-t border-zinc-900">
+  <div class="container-main mx-auto px-4 max-w-6xl text-center md:text-left">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      
+      <div class="fade-up">
+        <div class="flex items-center justify-center md:justify-start gap-3 mb-4">
+          <div class="w-10 h-10 flex items-center justify-center bg-gradient-to-br from-red-600 to-red-500 rounded-xl shadow-xl font-extrabold text-black">DS</div>
+          <span class="text-sm tracking-wider text-zinc-500 uppercase">DCoder SYS</span>
+        </div>
+        <p class="text-zinc-400 text-sm">Desenvolvimento focado em negócios e performance.</p>
+      </div>
+
+      <div class="fade-up stagger-1">
+        <h4 class="text-white font-semibold mb-4">Links Rápidos</h4>
+        <ul class="space-y-2 text-sm text-zinc-400">
+          <li><a href="#servicos" class="hover:text-red-500 transition">Serviços</a></li>
+          <li><a href="#projetos" class="hover:text-red-500 transition">Portfólio</a></li>
+          <li><a href="#produtos" class="hover:text-red-500 transition">Pacotes</a></li>
+        </ul>
+      </div>
+
+      <div class="fade-up stagger-2">
+        <h4 class="text-white font-semibold mb-4">Contato</h4>
+        <ul class="space-y-2 text-sm text-zinc-400">
+          <li>dcoderltda@gmail.com</li>
+          <li>(85) 99660-4247</li>
+        </ul>
+      </div>
+
+      <div class="fade-up stagger-3">
+        <h4 class="text-white font-semibold mb-4">Code</h4>
+        <div class="flex justify-center md:justify-start gap-4">
+          <a href="https://github.com/D-Coder-SYS?tab=repositories" class="text-zinc-400 hover:text-red-500 transition">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+    
+    <div class="border-t border-zinc-800 mt-8 pt-8 text-center">
+      <p class="text-zinc-500 text-sm">© 2024 DCoder SYS.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
